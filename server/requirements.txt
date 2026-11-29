@@ -1,0 +1,2 @@
+# Ubuntu ECS 系统环境使用 apt 的 python3-cryptography (3.4.8+)，无需其他第三方库
+cryptography>=3.4
